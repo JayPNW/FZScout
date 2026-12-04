@@ -55,7 +55,7 @@ static class ZoneNames
         ["The Southern Plains of Karana"] = "South Karana",
         ["The Warsliks Woods"] = "Warsliks Wood",
         ["The Western Plains of Karana"] = "West Karana",
-        ["Torden, the Bastion of Thunder"] = "Plane of War",
+        ["Torden, the Bastion of Thunder"] = "Bastion of Thunder",
         ["Torment, the Plane of Pain"] = "Plane of Torment",
         ["Vegarlson, The Earthen Badlands"] = "Plane of Earth",
     };

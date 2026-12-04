@@ -50,7 +50,7 @@
 | The Southern Plains of Karana                    | South Karana                                   |
 | The Warsliks Woods                               | Warsliks Wood                                  |
 | The Western Plains of Karana                     | West Karana                                    |
-| Torden, the Bastion of Thunder                   | Plane of War                                   |
+| Torden, the Bastion of Thunder                   | Bastion of Thunder                             |
 | Torment, the Plane of Pain                       | Plane of Torment                               |
 | Vegarlson, The Earthen Badlands                  | Plane of Earth                                 |
 | <same>                                           | Abysmal Sea                                    |
@@ -59,7 +59,6 @@
 | <same>                                           | Akheva Ruins                                   |
 | <same>                                           | Asylum of Anguish                              |
 | <same>                                           | Barindu, Hanging Gardens                       |
-| <same>                                           | Bastion of Thunder                             |
 | <same>                                           | Befallen                                       |
 | <same>                                           | Blackburrow                                    |
 | <same>                                           | Burning Woods                                  |
@@ -172,6 +171,7 @@
 | <same>                                           | Plane of Time A                                |
 | <same>                                           | Plane of Time B                                |
 | <same>                                           | Plane of Valor                                 |
+| <same>                                           | Plane of War                                   |
 | <same>                                           | Proving Grounds: The Mastery of Adaptation     |
 | <same>                                           | Proving Grounds: The Mastery of Corruption     |
 | <same>                                           | Proving Grounds: The Mastery of Destruction    |
