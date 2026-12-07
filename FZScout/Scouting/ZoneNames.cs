@@ -53,6 +53,7 @@ static class ZoneNames
         ["The Plane of Storms"] = "Plane of Storm",
         ["The Qeynos Aqueduct System"] = "Qeynos Catacombs",
         ["The Southern Plains of Karana"] = "South Karana",
+        ["The Tower of Solusek Ro"] = "Solusek Ro's Tower",
         ["The Warsliks Woods"] = "Warsliks Wood",
         ["The Western Plains of Karana"] = "West Karana",
         ["Torden, the Bastion of Thunder"] = "Bastion of Thunder",

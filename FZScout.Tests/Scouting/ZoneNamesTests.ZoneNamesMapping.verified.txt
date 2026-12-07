@@ -48,6 +48,7 @@
 | The Ruins of Old Paineel                         | The Hole                                       |
 | The Ruins of Sebilis                             | Old Sebilis                                    |
 | The Southern Plains of Karana                    | South Karana                                   |
+| The Tower of Solusek Ro                          | Solusek Ro's Tower                             |
 | The Warsliks Woods                               | Warsliks Wood                                  |
 | The Western Plains of Karana                     | West Karana                                    |
 | Torden, the Bastion of Thunder                   | Bastion of Thunder                             |
@@ -208,7 +209,6 @@
 | <same>                                           | Skyfire Mountains                              |
 | <same>                                           | Skyshrine                                      |
 | <same>                                           | Sleeper's Tomb                                 |
-| <same>                                           | Solusek Ro's Tower                             |
 | <same>                                           | Solusek's Eye                                  |
 | <same>                                           | South Qeynos                                   |
 | <same>                                           | Splitpaw                                       |
