@@ -130,6 +130,7 @@ class TrayApplication : IDisposable
             return;
         }
 
+        this._dependencies.Log.Warning("""Windows is hiding FZScout's tray icon. To reach it, go to Settings > Personalization > Taskbar > Other system tray icons, and turn on "Hidden icon menu" or "FZScout".""");
         this._window.ShowMinimizedOnTaskbar();
         ShowToastIfTurnedOn("FZScout is running", "Windows is hiding its tray icon, so it stays on the taskbar. To show the icon, go to Settings > Personalization > Taskbar > Other system tray icons.", BalloonIcon.Info);
     }
