@@ -2,6 +2,7 @@
 Acrylia Caverns
 Ak'Anon
 Akheva Ruins
+Arcstone, Isle of Spirits
 Asylum of Anguish
 Barindu, Hanging Gardens
 Bastion of Thunder
@@ -119,6 +120,7 @@ Muramite Proving Grounds
 Nagafen's Lair (SolB)
 Najena
 Natimbi, The Broken Shores
+Nedaria's Landing
 Nektulos Forest
 Neriak
 Netherbian Lair
@@ -171,10 +173,12 @@ Qinimi, Court of Nihilia
 Qvic, Prayer Grounds of Calling
 Ragrax, Stronghold of the Twelve
 Rathe Mountains
+Relic, the Artifact City
 Riftseeker's Sanctum
 Rivervale
 Riwwi, Coliseum of Games
 Ruined City of Dranik
+Ruins of Takish-Hiz
 Rujarkin Hills
 Rujarkin Hills: Prison Break
 Rujarkin Hills: The Hidden Vale
@@ -206,6 +210,7 @@ Stillmoon Temple
 Stonebrunt Mountains
 Stoneroot Falls
 Surefall Glade
+Sverag, Stronghold of Rage
 Swamp of No Hope
 Tacvi, Seat of the Slaver
 Takish-Hiz
@@ -225,6 +230,8 @@ The Bazaar
 The Bloodfields
 The Broodlands
 The Deep
+The Devastation
+The Elddar Forest
 The Feerrott
 The Grey
 The Hive
@@ -234,6 +241,7 @@ The Overthere
 The Ruins of Illsalin
 The Undershore
 The Warrens
+Theater of Blood
 Thundercrest Isles
 Thurgadin
 Timorous Deep

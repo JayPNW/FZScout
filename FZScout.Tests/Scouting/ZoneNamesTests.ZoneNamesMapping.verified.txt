@@ -58,6 +58,7 @@
 | <same>                                           | Acrylia Caverns                                |
 | <same>                                           | Ak'Anon                                        |
 | <same>                                           | Akheva Ruins                                   |
+| <same>                                           | Arcstone, Isle of Spirits                      |
 | <same>                                           | Asylum of Anguish                              |
 | <same>                                           | Barindu, Hanging Gardens                       |
 | <same>                                           | Befallen                                       |
@@ -150,6 +151,7 @@
 | <same>                                           | Mons Letalis                                   |
 | <same>                                           | Muramite Proving Grounds                       |
 | <same>                                           | Najena                                         |
+| <same>                                           | Nedaria's Landing                              |
 | <same>                                           | Nektulos Forest                                |
 | <same>                                           | Netherbian Lair                                |
 | <same>                                           | Nobles' Causeway                               |
@@ -190,9 +192,11 @@
 | <same>                                           | Qvic, Prayer Grounds of Calling                |
 | <same>                                           | Ragrax, Stronghold of the Twelve               |
 | <same>                                           | Rathe Mountains                                |
+| <same>                                           | Relic, the Artifact City                       |
 | <same>                                           | Rivervale                                      |
 | <same>                                           | Riwwi, Coliseum of Games                       |
 | <same>                                           | Ruined City of Dranik                          |
+| <same>                                           | Ruins of Takish-Hiz                            |
 | <same>                                           | Sanctus Seru                                   |
 | <same>                                           | Scarlet Desert                                 |
 | <same>                                           | Sewars of Dranik A                             |
@@ -218,6 +222,7 @@
 | <same>                                           | Stonebrunt Mountains                           |
 | <same>                                           | Stoneroot Falls                                |
 | <same>                                           | Surefall Glade                                 |
+| <same>                                           | Sverag, Stronghold of Rage                     |
 | <same>                                           | Swamp of No Hope                               |
 | <same>                                           | Tacvi, Seat of the Slaver                      |
 | <same>                                           | Temple of Droga                                |
@@ -231,6 +236,8 @@
 | <same>                                           | The Bloodfields                                |
 | <same>                                           | The Broodlands                                 |
 | <same>                                           | The Deep                                       |
+| <same>                                           | The Devastation                                |
+| <same>                                           | The Elddar Forest                              |
 | <same>                                           | The Feerrott                                   |
 | <same>                                           | The Grey                                       |
 | <same>                                           | The Hive                                       |
@@ -239,6 +246,7 @@
 | <same>                                           | The Ruins of Illsalin                          |
 | <same>                                           | The Undershore                                 |
 | <same>                                           | The Warrens                                    |
+| <same>                                           | Theater of Blood                               |
 | <same>                                           | Thundercrest Isles                             |
 | <same>                                           | Timorous Deep                                  |
 | <same>                                           | Tipt, Treacherous Crags                        |
