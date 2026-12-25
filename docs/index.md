@@ -26,7 +26,6 @@ Leave it running and it will automatically report zone bonuses as you play.
 
 | Name | Issue |
 |-|-|
-| Nedaria's Landing | Missing from Frostreaver.zone |
 | Cabilis | The site lists just one zone but it's actually two zones |
 | Felwithe | The site lists just one zone but it's actually two zones |
 | Kaladin | The site lists just one zone but it's actually two zones |
