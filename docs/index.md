@@ -2,6 +2,8 @@
 
 Set-and-forget app that watches for Everquest Resource Hunter zone bonuses and automatically reports them to [fangbreaker.zone](https://fangbreaker.zone) and [frostreaver.zone](https://frostreaver.zone). Every player who runs it helps fill in the day's bonus list for everyone.
 
+[Download](https://github.com/JayPNW/FZScout/releases/latest/download/FZScout-win-Setup.exe){: .download-button }
+
 # Getting Started
 
 1. In EverQuest enable logging by typing `/log on`.
