@@ -6,10 +6,8 @@ Set-and-forget app that watches for Everquest Resource Hunter zone bonuses and a
 
 # Getting Started
 
-1. In EverQuest enable logging by typing `/log on`.
-1. [Download](https://github.com/JayPNW/FZScout/releases/latest/download/FZScout-win-Setup.exe) and run `FZScout-win-Setup.exe`. (You may need to bypass a Windows SmartScreen warning.)
-1. [Create an API key](create-api-key.md) for Fangbreaker.zone/Frostreaver.zone.
-1. Paste the API key into FZScout Settings.
+1. [Download](https://github.com/JayPNW/FZScout/releases/latest/download/FZScout-win-Setup.exe) and run it. (You may need to bypass a Windows SmartScreen warning.)
+1. [Create a key](create-api-key.md) and paste it into FZScout.
 
 The FZScout icon should appear in your system tray notification area. 
 Leave it running and it will automatically report zone bonuses as you play.
