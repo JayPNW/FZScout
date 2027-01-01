@@ -12,8 +12,6 @@ Set-and-forget app that watches for Everquest Resource Hunter zone bonuses and a
 The FZScout icon should appear in your system tray notification area. 
 Leave it running and it will automatically report zone bonuses as you play.
 
-[Is it Safe?](is-it-safe.md)
-
 # Tray Icons
 
 | Icon                                            | Meaning                                                             |
@@ -22,3 +20,4 @@ Leave it running and it will automatically report zone bonuses as you play.
 | ![Emerald hourglass](assets/FZScoutWaiting.png) | Waiting for timeout to report "none".                               |
 | ![Grey gem](assets/FZScoutNotScouting.png)      | Waiting for EQ.                                            |
 
+[Is it Safe?](is-it-safe.md) · [About Me](about.md)
